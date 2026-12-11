@@ -1,7 +1,7 @@
 <div align="center">
 
   <!-- Profile Image -->
-  <img src="assets/Naveen.png" alt="Naveen K" width="160" style="border-radius: 50%; border: 3px solid #3b82f6;" />
+  <img src="assets/Naveen_professional.png" alt="Naveen K" width="160" style="border-radius: 50%; border: 3px solid #3b82f6;" />
 
   # 📊 Naveen K
   ### **Data Analyst, Power BI Developer & Data Engineer**
