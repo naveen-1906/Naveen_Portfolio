@@ -12,7 +12,7 @@
 
   [![Portfolio](https://img.shields.io/badge/Live_Portfolio-Website-blue?style=for-the-badge&logo=googlechrome&logoColor=white)](https://naveenk.github.io/)
   [![LinkedIn](https://img.shields.io/badge/LinkedIn-Naveen_K-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/naveen-k-122a49325/)
-  [![GitHub](https://img.shields.io/badge/GitHub-Naveen--19062004-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Naveen-19062004)
+  [![GitHub](https://img.shields.io/badge/GitHub-naveen--1906-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/naveen-1906)
   [![Email](https://img.shields.io/badge/Email-naveenkumar19sai%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:naveenkumar19sai@gmail.com)
 
   ---
@@ -90,7 +90,7 @@ An end-to-end interactive Power BI dashboard analyzing **20,100+ healthcare insu
 - **Data Modeling:** Modeled a robust star-schema relational model joining claims, patients, providers, and diagnosis tables.
 - **Interactive UI:** Dynamic bookmarks, slicers, drill-through capabilities, and custom tooltip pages.
 
-🔗 **[Live Power BI Dashboard](https://app.powerbi.com/view?r=eyJrIjoiYTc3YzJjZDUtZDkyMy00NjE1LTkyNzYtZTJlMDgyNjc2NDk1IiwidCI6IjNjYjM3ODQ0LTAxZGEtNGJlYS04MDEwLTBmYjFmNWExZWM0ZSJ9)** | 💻 **[GitHub Repository](https://github.com/Naveen-19062004)**
+🔗 **[Live Power BI Dashboard](https://app.powerbi.com/view?r=eyJrIjoiYTc3YzJjZDUtZDkyMy00NjE1LTkyNzYtZTJlMDgyNjc2NDk1IiwidCI6IjNjYjM3ODQ0LTAxZGEtNGJlYS04MDEwLTBmYjFmNWExZWM0ZSJ9)** | 💻 **[GitHub Repository](https://github.com/naveen-1906)**
 
 ---
 
@@ -106,7 +106,7 @@ Built for credit risk officers and financial analysts, this dashboard evaluates 
 - **Demographic Breakdown:** Interactive analysis of approval rates vs. risk parameters across age, employment length, and credit scores.
 - **Interactive Drill-Down:** Dynamic views enabling deep dives into high-risk borrower accounts to minimize Non-Performing Assets (NPAs).
 
-🔗 **[Live Power BI Dashboard](https://app.powerbi.com/view?r=eyJrIjoiYWU5OTExZmMtYjAxZS00Nzg2LWE4NDItOTEyODA1ZmM0YjczIiwidCI6IjNjYjM3ODQ0LTAxZGEtNGJlYS04MDEwLTBmYjFmNWExZWM0ZSJ9&pageName=a56d3a7f7bbeca828566)** | 💻 **[GitHub Repository](https://github.com/Naveen-19062004)**
+🔗 **[Live Power BI Dashboard](https://app.powerbi.com/view?r=eyJrIjoiYWU5OTExZmMtYjAxZS00Nzg2LWE4NDItOTEyODA1ZmM0YjczIiwidCI6IjNjYjM3ODQ0LTAxZGEtNGJlYS04MDEwLTBmYjFmNWExZWM0ZSJ9&pageName=a56d3a7f7bbeca828566)** | 💻 **[GitHub Repository](https://github.com/naveen-1906)**
 
 ---
 
@@ -122,7 +122,7 @@ A multi-page commercial reporting solution tracking revenue streams, gross margi
 - **Time Intelligence:** Implemented `YTD`, `QTD`, `MTD`, `YoY Growth %`, and `Prior Year Comparison` DAX logic.
 - **Executive Summaries:** Self-service filters by region, manager, and product line to assist leadership strategic planning.
 
-🔗 **[Live Power BI Dashboard](https://app.powerbi.com/view?r=eyJrIjoiOGYzMGU3ZjktMTU5OC00MGIxLThlZTMtYzFhMzc3OTY2OWIzIiwidCI6IjNjYjM3ODQ0LTAxZGEtNGJlYS04MDEwLTBmYjFmNWExZWM0ZSJ9)** | 💻 **[GitHub Repository](https://github.com/Naveen-19062004)**
+🔗 **[Live Power BI Dashboard](https://app.powerbi.com/view?r=eyJrIjoiOGYzMGU3ZjktMTU5OC00MGIxLThlZTMtYzFhMzc3OTY2OWIzIiwidCI6IjNjYjM3ODQ0LTAxZGEtNGJlYS04MDEwLTBmYjFmNWExZWM0ZSJ9)** | 💻 **[GitHub Repository](https://github.com/naveen-1906)**
 
 ---
 
@@ -138,7 +138,7 @@ Designed a normalized relational database (3NF) with 6 interconnected tables ana
 - **Complex SQL Queries:** Utilized Multi-table `JOIN`s, Subqueries, `CASE` statements, and Window Functions for cost analysis.
 - **Logistics Insights:** Quantified rider profit margins, fuel surcharge impacts, and high-cost delivery geographic clusters.
 
-💻 **[View SQL Script](https://github.com/Naveen-19062004/Last_Mile_Delivery_Cost_Surge_Analyzer.sql)**
+💻 **[View SQL Script](https://github.com/naveen-1906/Last_Mile_Delivery_Cost_Surge_Analyzer.sql)**
 
 ---
 
@@ -206,7 +206,7 @@ To run this portfolio locally on your computer:
 
 ```bash
 # 1. Clone this repository
-git clone https://github.com/Naveen-19062004/Naveen_Portfolio.git
+git clone https://github.com/naveen-1906/Naveen_Portfolio.git
 
 # 2. Navigate to the project directory
 cd Naveen_Portfolio
@@ -220,7 +220,7 @@ cd Naveen_Portfolio
 
 - 🌐 **Portfolio Website:** [naveenk.github.io](https://naveenk.github.io/)
 - 💼 **LinkedIn:** [Naveen K](https://www.linkedin.com/in/naveen-k-122a49325/)
-- 🐙 **GitHub:** [Naveen-19062004](https://github.com/Naveen-19062004)
+- 🐙 **GitHub:** [naveen-1906](https://github.com/naveen-1906)
 - ✉️ **Email:** [naveenkumar19sai@gmail.com](mailto:naveenkumar19sai@gmail.com)
 - 📱 **Phone:** +91 6382445356
 - 📍 **Location:** Chennai, Tamil Nadu, India
