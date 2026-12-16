@@ -188,7 +188,7 @@ A smart city IoT prototype utilizing ultrasonic water-level sensors and microcon
 
 ### **Experience**
 **Data Analyst / Power BI Developer Intern**  
-*BDreamz Global Solutions — Chennai, India* | **Jan 2025 – Jun 2025 (6 Months)**
+*BDreamz Global Solutions — Chennai, India* | **Feb 2026 – Aug 2026 (6 Months)**
 - Built 5+ interactive Power BI reports using 60+ DAX measures and Star Schema modeling.
 - Cleaned and prepared large datasets using MySQL, CTEs, Window Functions, and Power Query.
 - Conducted exploratory data analysis (EDA) using Python (Pandas, NumPy) in Jupyter Notebooks.
