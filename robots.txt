@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://naveenk.github.io/sitemap.xml
+Sitemap: https://naveen-1906.github.io/Naveen_Portfolio/sitemap.xml

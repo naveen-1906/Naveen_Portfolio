@@ -10,7 +10,7 @@
 
   📍 **Chennai, Tamil Nadu, India** | 🎓 **B.E. Electronics & Communication Engineering**
 
-  [![Portfolio](https://img.shields.io/badge/Live_Portfolio-Website-blue?style=for-the-badge&logo=googlechrome&logoColor=white)](https://naveenk.github.io/)
+  [![Portfolio](https://img.shields.io/badge/Live_Portfolio-Website-blue?style=for-the-badge&logo=googlechrome&logoColor=white)](https://naveen-1906.github.io/Naveen_Portfolio/)
   [![LinkedIn](https://img.shields.io/badge/LinkedIn-Naveen_K-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/naveen-k-122a49325/)
   [![GitHub](https://img.shields.io/badge/GitHub-naveen--1906-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/naveen-1906)
   [![Email](https://img.shields.io/badge/Email-naveenkumar19sai%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:naveenkumar19sai@gmail.com)
@@ -59,7 +59,7 @@ During my 6-month hands-on training and experience at **BDreamz Global Solutions
 
 - 💼 **Current Status:** Open to Full-Time Data Analyst, Power BI Developer & Data Engineer roles
 - 🎯 **Core Strengths:** Power BI, DAX, SQL (MySQL & Oracle), Microsoft Azure, Python (Pandas, EDA), Advanced Excel, ETL, Power Query
-- 🌐 **Live Portfolio:** [https://naveenk.github.io](https://naveenk.github.io)
+- 🌐 **Live Portfolio:** [https://naveen-1906.github.io/Naveen_Portfolio/](https://naveen-1906.github.io/Naveen_Portfolio/)
 
 ---
 
@@ -218,7 +218,7 @@ cd Naveen_Portfolio
 
 ## 📬 Contact & Connect
 
-- 🌐 **Portfolio Website:** [naveenk.github.io](https://naveenk.github.io/)
+- 🌐 **Portfolio Website:** [naveen-1906.github.io/Naveen_Portfolio](https://naveen-1906.github.io/Naveen_Portfolio/)
 - 💼 **LinkedIn:** [Naveen K](https://www.linkedin.com/in/naveen-k-122a49325/)
 - 🐙 **GitHub:** [naveen-1906](https://github.com/naveen-1906)
 - ✉️ **Email:** [naveenkumar19sai@gmail.com](mailto:naveenkumar19sai@gmail.com)
