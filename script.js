@@ -5,7 +5,7 @@ const html = document.documentElement;
 const themeBtn = document.getElementById('themeBtn');
 const themeIcon = document.getElementById('themeIcon');
 const themeColorMetas = document.querySelectorAll('meta[name="theme-color"]');
-const RESUME_ASSET_PATH = 'assets/Naveen_K_Data_Analyst.pdf?v=20261215';
+const RESUME_ASSET_PATH = 'assets/Naveen_K_Resume_Exp.pdf?v=20261224';
 const THEME_COLORS = {
   light: '#fdfdfc',
   dark: '#0a0a0b'
